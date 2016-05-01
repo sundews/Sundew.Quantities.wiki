@@ -10,7 +10,7 @@ For more convenience to create the desired units, users can add their own extens
 
 
 
-## DistanceAcceleration
+## Distance
 
 **Usage**<br />
 ``` C#
@@ -37,6 +37,12 @@ this.output.WriteLine(millimeters);
 // 7 [mm]
 ```
 
+
+
+
+
+## Acceleration
+
 **Usage**<br />
 ``` C#
 // Extension method for the acceleration base unit (m/s^2).
@@ -49,7 +55,9 @@ var kmph2 = 5.ToAcceleration(x => x.Kilo.Meters / x.Square.Hours);
 var miphps = new Acceleration(6, x => x.Miles / x.Hours / x.Seconds);
 
 // Constructor, which accepts any IUnit (Primarily used by serialization).
-var mmps2 = new Acceleration(7, UnitSystem.GetUnitFrom("mm/s²", ParseSettings.DefaultInvariantCulture).Value);
+var mmps2 = new Acceleration(
+    7,
+    UnitSystem.GetUnitFrom("mm/s²", ParseSettings.DefaultInvariantCulture).Value);
 
 this.output.WriteLine(mps2);
 this.output.WriteLine(kmph2);
