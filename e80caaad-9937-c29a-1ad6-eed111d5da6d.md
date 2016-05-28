@@ -6,7 +6,7 @@ Distance units.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Sundew.Quantities.Spatial.UnitSelection.DistanceUnits<br />
-**Namespace:**&nbsp;<a href="c5244b7f-4e83-4002-69d6-6cbe1775fc0e">Sundew.Quantities.Spatial.UnitSelection</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="c5244b7f-4e83-4002-69d6-6cbe1775fc0e">Sundew.Quantities.Spatial.UnitSelection</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

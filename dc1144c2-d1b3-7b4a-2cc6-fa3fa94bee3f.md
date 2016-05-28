@@ -3,7 +3,7 @@
 
 Returns a hash code for this instance.
 
-**Namespace:**&nbsp;<a href="57ca7726-b00b-e455-760a-21196c60a85e">Sundew.Quantities.Engine.Representations.Flat</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="57ca7726-b00b-e455-760a-21196c60a85e">Sundew.Quantities.Engine.Representations.Flat</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

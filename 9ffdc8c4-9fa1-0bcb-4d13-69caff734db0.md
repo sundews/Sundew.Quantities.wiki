@@ -6,7 +6,7 @@ Flat representation of a constant value.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Sundew.Quantities.Engine.Representations.Conversion.ConstantFlatIdentifierRepresentation<br />
-**Namespace:**&nbsp;<a href="1d3e3051-33cd-b523-f02d-dead509b6945">Sundew.Quantities.Engine.Representations.Conversion</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="1d3e3051-33cd-b523-f02d-dead509b6945">Sundew.Quantities.Engine.Representations.Conversion</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

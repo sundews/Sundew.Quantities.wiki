@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="f6620083-7784-6de2-6cf6-b5cbfd5fde32">UnitReductionResult</a> class.
 
-**Namespace:**&nbsp;<a href="df844a07-9f00-78ea-f12f-77a89740253e">Sundew.Quantities.Engine.Representations.Evaluation</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="df844a07-9f00-78ea-f12f-77a89740253e">Sundew.Quantities.Engine.Representations.Evaluation</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

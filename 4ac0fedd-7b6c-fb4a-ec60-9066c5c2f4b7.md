@@ -3,7 +3,7 @@
 
 Converts this object to a <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a> using the specified unit.
 
-**Namespace:**&nbsp;<a href="d5222b46-c670-9931-a34f-f690927f328c">Sundew.Quantities.Engine.Quantities</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="d5222b46-c670-9931-a34f-f690927f328c">Sundew.Quantities.Engine.Quantities</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

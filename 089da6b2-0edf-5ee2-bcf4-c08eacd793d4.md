@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="db8810f6-94fd-0b4a-8c1e-1e0dab36344f">ExpressionParseException</a> class.
 
-**Namespace:**&nbsp;<a href="bc11c1e6-1312-9df8-b773-d986ddeef960">Sundew.Quantities.Engine.Representations.Hierarchical.Parsing.Exceptions</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="bc11c1e6-1312-9df8-b773-d986ddeef960">Sundew.Quantities.Engine.Representations.Hierarchical.Parsing.Exceptions</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

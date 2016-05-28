@@ -3,7 +3,7 @@
 
 Gets the units.
 
-**Namespace:**&nbsp;<a href="967f30cb-06a8-551b-069a-f39f5f115b69">Sundew.Quantities.Photometry.UnitSelection</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="967f30cb-06a8-551b-069a-f39f5f115b69">Sundew.Quantities.Photometry.UnitSelection</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

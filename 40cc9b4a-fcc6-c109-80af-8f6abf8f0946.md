@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="57b7533d-b6d0-0532-7f3c-668bb44ad434">Power</a> class.
 
-**Namespace:**&nbsp;<a href="06ae3d3a-b132-cd5d-a929-cdeefa014bdd">Sundew.Quantities.Mechanics</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="06ae3d3a-b132-cd5d-a929-cdeefa014bdd">Sundew.Quantities.Mechanics</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

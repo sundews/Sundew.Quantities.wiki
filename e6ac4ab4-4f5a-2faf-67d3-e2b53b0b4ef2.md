@@ -6,7 +6,7 @@ Extends <a href="2875c15f-e9ee-b718-0837-d8a29c6d52ea">IQuantity(TQuantity)</a> 
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Sundew.Quantities.QuantityExtensions<br />
-**Namespace:**&nbsp;<a href="795e4538-f087-b32e-f9e5-5e3bbda0e57b">Sundew.Quantities</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="795e4538-f087-b32e-f9e5-5e3bbda0e57b">Sundew.Quantities</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

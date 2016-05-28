@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="e0fec385-cca0-6f84-1d1c-5c2edc312a17">Inductance</a> class.
 
-**Namespace:**&nbsp;<a href="a148ee5d-09dd-d2c5-2085-f3c4697fe01c">Sundew.Quantities.Electromagnetism</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="a148ee5d-09dd-d2c5-2085-f3c4697fe01c">Sundew.Quantities.Electromagnetism</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

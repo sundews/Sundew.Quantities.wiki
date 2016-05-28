@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="00bc7088-f307-21c6-6620-47e6c9f75c3e">Velocity</a> class.
 
-**Namespace:**&nbsp;<a href="96c1cb35-8ebf-59bd-5de2-5c91dad436ec">Sundew.Quantities.Spacetime</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="96c1cb35-8ebf-59bd-5de2-5c91dad436ec">Sundew.Quantities.Spacetime</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

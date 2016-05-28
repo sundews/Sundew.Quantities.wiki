@@ -6,7 +6,7 @@ Unit selector for <a href="d747048d-f838-e26f-8eb0-02e1ff70f601">Distance</a>.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="d3ea8212-85e3-be36-d7c2-c31d32e2e0d6">Sundew.Quantities.Engine.UnitSelection.ExponentSelector</a>(<a href="96b6a3e2-1e86-803e-0cc0-ef8f670b3050">IDistanceUnitSelector</a>, <a href="4c5ca1d3-4a03-1b91-661a-4e9074002de9">IPrefixedDistanceUnitSelector</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="165c357e-fcb8-c692-79f3-0fefed9168bc">Sundew.Quantities.Engine.UnitSelection.PrefixSelector</a>(<a href="96b6a3e2-1e86-803e-0cc0-ef8f670b3050">IDistanceUnitSelector</a>, <a href="4c5ca1d3-4a03-1b91-661a-4e9074002de9">IPrefixedDistanceUnitSelector</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sundew.Quantities.Spatial.UnitSelection.DistanceUnitSelector<br />
-**Namespace:**&nbsp;<a href="c5244b7f-4e83-4002-69d6-6cbe1775fc0e">Sundew.Quantities.Spatial.UnitSelection</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="c5244b7f-4e83-4002-69d6-6cbe1775fc0e">Sundew.Quantities.Spatial.UnitSelection</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

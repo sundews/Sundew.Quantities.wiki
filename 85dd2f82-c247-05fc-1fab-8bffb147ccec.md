@@ -3,7 +3,7 @@
 
 Returns a <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a> that represents this instance.
 
-**Namespace:**&nbsp;<a href="d39c4dd4-3dd4-5bc3-22c9-ec5ff3482cdf">Sundew.Quantities.Engine.Representations.Hierarchical.Expressions</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="d39c4dd4-3dd4-5bc3-22c9-ec5ff3482cdf">Sundew.Quantities.Engine.Representations.Hierarchical.Expressions</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 

@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="a9a7c66f-4fe5-c583-0b70-f015f08cba38">RadianUnit</a> class.
 
-**Namespace:**&nbsp;<a href="a28c5e2c-040e-11ed-52ee-5d91c1d12cdc">Sundew.Quantities.Engine.Units</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="a28c5e2c-040e-11ed-52ee-5d91c1d12cdc">Sundew.Quantities.Engine.Units</a><br />**Assembly:**&nbsp;Sundew.Quantities (in Sundew.Quantities.dll) Version: 1.0.2.0 (1.0.2.0)
 
 ## Syntax
 
